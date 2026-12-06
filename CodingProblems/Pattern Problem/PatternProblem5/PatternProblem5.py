@@ -6,8 +6,5 @@ def PatternProblem5 (val:int):
         result = result + "\n"
     return result;
 
-
-
-
 user_input = int(input("Enter a Number: \n"))
 print(PatternProblem5(user_input))

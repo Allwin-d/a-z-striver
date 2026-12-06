@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run JavaScript file",
+      "type": "process",
+      "command": "node",
+      "args": ["${file}"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Python file",
+      "type": "process",
+      "command": "py",
+      "args": ["${file}"],
+      "problemMatcher": []
+    }
+  ]
+}

@@ -152,3 +152,6 @@ node ".\CodingProblems\Pattern Problem\PatternProblem1\PatternProblem1.ts" 5
 ```
 
 The final `5` is available in the script as `process.argv[2]`.
+
+python ".\CodingProblems\Pattern Problem\PatternProblem4\PatternProblem4.py"
+node ".\CodingProblems\Pattern Problem\PatternProblem5\PatternProblem5.ts" 5
